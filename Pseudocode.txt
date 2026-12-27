@@ -1,0 +1,39 @@
+//============================================================================
+// Name        : Pseudocode.txt
+// Author      : Anita Rashidian
+// Description : CSC 450 Module 2 - Pseudocode for Assignment 2.cpp
+//============================================================================
+
+START
+    SET NUM_ROUNDS to 3
+    SET MAX_LENGTH to 1000
+    DISPLAY "=== String Concatenation Program ==="
+    FOR round = 1 TO NUM_ROUNDS
+        DISPLAY "Round " + round + " of " + NUM_ROUNDS
+        firstString = CALL readString("Enter the first string: ")
+        secondString = CALL readString("Enter the second string: ")
+        SET combined to firstString + secondString
+        DISPLAY "Concatenated result: " + combined
+        DISPLAY length of firstString + " + " + length of secondString + " = " + length of combined
+    END FOR
+    DISPLAY "Program complete."
+END
+
+FUNCTION readString(prompt)
+    LOOP
+        DISPLAY prompt
+        READ whole line into input
+        IF input could not be read THEN
+            DISPLAY "No more input. Ending program."
+            EXIT program
+        ELSE IF input is empty THEN
+            DISPLAY "Input cannot be empty. Please try again."
+        ELSE IF length of input > MAX_LENGTH THEN
+            DISPLAY "Input is too long. Please try again."
+        ELSE
+            RETURN input
+        END IF
+    END LOOP
+END FUNCTION
+
+asdasda
